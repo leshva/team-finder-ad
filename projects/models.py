@@ -14,7 +14,7 @@ class Project(models.Model):
         max_length=200,
         verbose_name="Название проекта",
     )
-    desription = models.TextField(
+    description = models.TextField(
         blank=True,
         verbose_name="Описание проекта",
     )
